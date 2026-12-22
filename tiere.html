@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fiktive Tierprofile nach Name und Tierart durchsuchen.">
+  <title>Tiervermittlung | Pfotenbrücke</title>
+  <link rel="icon" href="bilder/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="demo">Fiktives Webdesign-Projekt · Keine echte Tiervermittlung oder Spendenannahme</div>
+<header class="header">
+ <div class="wrap header-inner">
+  <a class="brand" href="index.html"><img src="bilder/logo.svg" alt="" width="43" height="43"><span>pfotenbrücke<span class="brand-sub">TIERSCHUTZ MIT HERZ</span></span></a>
+  <button type="button" class="menu-toggle" aria-controls="navigation" aria-expanded="false">Menü <span aria-hidden="true">☰</span></button>
+  <nav id="navigation" aria-label="Hauptnavigation"><a href="index.html">Startseite</a><a href="tiere.html" aria-current="page">Tiervermittlung</a><a href="verein.html">Über uns</a><a href="mitmachen.html">Mitmachen</a><a class="nav-cta" href="kontakt.html">Kontakt <span aria-hidden="true">↗</span></a></nav>
+ </div>
+</header>
+<main id="inhalt"><section class="page-head"><div class="wrap"><p class="eyebrow">Tiervermittlung</p><h1>Finde deinen tierischen Freund.</h1><p class="lead">Jedes Tier hat seine eigene Geschichte. Lerne unsere fiktiven Schützlinge kennen und entdecke, wer zu deinem Alltag passen könnte.</p></div></section>
+<section class="wrap section listing"><div class="filters" id="filters" hidden><div class="search-field"><label for="animal-search">Tiere suchen</label><input id="animal-search" type="search" placeholder="Name, Alter oder Eigenschaften"></div><fieldset><legend>Tierart</legend><div class="filter-options"><button type="button" data-filter="alle" aria-pressed="true">Alle</button><button type="button" data-filter="hund" aria-pressed="false">Hunde</button><button type="button" data-filter="katze" aria-pressed="false">Katzen</button></div></fieldset></div>
+<p class="result-count" id="result-count" role="status">3 Tiere im Beispiel</p><div class="animal-grid" id="animal-results"><article class="animal-card" data-animal data-species="hund" data-search="Milo Hund 3 Jahre Rüde Neugieriger Entdecker mit großer Freude an Spaziergängen. Ein ruhiges, aktives Zuhause mit Zeit für gemeinsame Spaziergänge. Menschen, die ihm mit Geduld begegnen und klare Orientierung geben. Aktiv und lernfreudig Geduld beim Kennenlernen Freut sich auf gemeinsame Ausflüge">
+ <a class="animal-photo" href="milo.html" tabindex="-1" aria-hidden="true"><img src="bilder/milo.webp" alt="" width="1448" height="1086" loading="lazy"></a>
+ <div class="animal-body"><p class="meta">Hund · 3 Jahre · Rüde</p><h3><a href="milo.html">Milo</a></h3><p>Neugieriger Entdecker mit großer Freude an Spaziergängen.</p><a class="text-link" href="milo.html" aria-label="Profil von Milo ansehen">Profil ansehen <span aria-hidden="true">→</span></a></div>
+ </article><article class="animal-card" data-animal data-species="katze" data-search="Luna Katze 5 Jahre Weiblich Ruhige Sonnenplatz-Liebhaberin mit einem sanften Wesen. Ein ruhiger Haushalt mit sicheren Rückzugsmöglichkeiten und Menschen, die ihre Grenzen respektieren. Sanft und zurückhaltend Mag ruhige Gesellschaft Braucht sichere Rückzugsorte">
+ <a class="animal-photo" href="luna.html" tabindex="-1" aria-hidden="true"><img src="bilder/luna.webp" alt="" width="1448" height="1086" loading="lazy"></a>
+ <div class="animal-body"><p class="meta">Katze · 5 Jahre · Weiblich</p><h3><a href="luna.html">Luna</a></h3><p>Ruhige Sonnenplatz-Liebhaberin mit einem sanften Wesen.</p><a class="text-link" href="luna.html" aria-label="Profil von Luna ansehen">Profil ansehen <span aria-hidden="true">→</span></a></div>
+ </article><article class="animal-card" data-animal data-species="hund" data-search="Bruno Hund 7 Jahre Rüde Gelassener Begleiter, der gemütliche Tage und Nähe liebt. Ein entspannter Haushalt, möglichst mit ebenerdigem Rückzugsort. Bruno wünscht sich liebevolle Menschen und Bewegung in seinem eigenen Tempo. Gemütlich und freundlich Kurze Spaziergänge Verlässliche Routinen">
+ <a class="animal-photo" href="bruno.html" tabindex="-1" aria-hidden="true"><img src="bilder/bruno.webp" alt="" width="1448" height="1086" loading="lazy"></a>
+ <div class="animal-body"><p class="meta">Hund · 7 Jahre · Rüde</p><h3><a href="bruno.html">Bruno</a></h3><p>Gelassener Begleiter, der gemütliche Tage und Nähe liebt.</p><a class="text-link" href="bruno.html" aria-label="Profil von Bruno ansehen">Profil ansehen <span aria-hidden="true">→</span></a></div>
+ </article></div><div id="no-results" class="empty" hidden><h2>Keine passenden Tiere gefunden.</h2><p>Versuche einen anderen Suchbegriff oder setze die Filter zurück.</p><button class="outline" id="reset-filters" type="button">Filter zurücksetzen</button></div></section></main>
+<footer class="footer"><div class="wrap footer-grid">
+ <div><a class="brand brand-footer" href="index.html"><img src="bilder/logo.svg" alt="" width="40" height="40"><span>pfotenbrücke</span></a><p>Eine zweite Chance für jedes Tier.<br>Fiktives Projekt von Digitales Ehrenamt.</p></div>
+ <div><h2>Entdecken</h2><a href="tiere.html">Tiervermittlung</a><a href="verein.html">Über uns</a><a href="mitmachen.html">Mitmachen</a></div>
+ <div><h2>Informationen</h2><a href="kontakt.html">Kontakt</a><a href="demo.html">Hinweise zum Testprojekt</a></div>
+ <div class="footer-end"><p>2026 · Pfotenbrücke</p><p>Keine echte Organisation.</p></div>
+</div></footer>
+</body>
+</html>
